@@ -1,0 +1,10 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Sprites","order":3,"path":"folders/Sprites.yy",},
+    {"name":"Objetos","order":1,"path":"folders/Objetos.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"obj_colisor","order":1,"path":"objects/obj_colisor/obj_colisor.yy",},
+    {"name":"spr_colisor","order":1,"path":"sprites/spr_colisor/spr_colisor.yy",},
+  ],
+}
